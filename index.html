@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Movie Watchlist</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+
+  <header>
+    <h1>🎬 Movie Watchlist</h1>
+    <p>Movies I want to watch</p>
+  </header>
+
+  <main>
+
+    <section class="login-section">
+      <h2>Owner Login</h2>
+
+      <form id="loginForm">
+        <input
+          type="email"
+          id="email"
+          placeholder="Your email"
+          required
+        >
+
+        <input
+          type="password"
+          id="password"
+          placeholder="Your password"
+          required
+        >
+
+        <button type="submit">Login</button>
+      </form>
+
+      <button id="logoutBtn" hidden>Logout</button>
+      <p id="loginStatus"></p>
+    </section>
+
+    <section id="addSection" hidden>
+      <h2>Add a Movie</h2>
+
+      <form id="movieForm">
+        <input
+          type="text"
+          id="movieTitle"
+          placeholder="Enter movie name"
+          required
+        >
+
+        <input
+          type="text"
+          id="movieNotes"
+          placeholder="Optional notes"
+        >
+
+        <button type="submit">Add Movie +</button>
+      </form>
+    </section>
+
+    <section class="movies-section">
+      <h2>My Watchlist</h2>
+      <p id="movieCount">Loading movies...</p>
+
+      <div id="movieList"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Made with ❤️ for movie lovers</p>
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
